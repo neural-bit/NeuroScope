@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="NeuroScope/NeuroScope.vcxproj" />
+  <Project Path="sfun_neuroscope/sfun_neuroscope.vcxproj" />
+  <Project Path="sfun_time/sfun_time.vcxproj" />
+</Solution>
